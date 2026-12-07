@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title>EPHEMERAL</title>
+        
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+
+        <!-- Background Design -->
+
+        <div class="grain"></div>
+
+        <!-- Background Music -->
+
+        <audio id="backgroundMusic" loop>
+        <source src="audio/YTSave.to_YouTube_Media_XDbjIL6OK2A_yedira-Zhe-Kamil-u-keep-leaving-Official-Lyric-Video_011_vbr.mp3" type="audio/mp3">
+        </audio>
+
+        <button id="musicToggle" class="music-toggle">MUSIC: OFF</button>
+
+        <!-- Main Content -->
+
+        <main id="experience">
+
+            <!-- Header -->
+            <header>
+                
+                <span>E P H E M E R A L</span>
+                <span id="sceneCount">01 / 05</span>
+        
+            </header>
+
+
+            <!-- Scene 1: The Arrival -->
+
+            <section class="scene active" id="arrival">
+
+                <!-- Background Elements -->
+                <div class="sun"></div>
+                <div class="horizon"></div>
+
+                <!-- Main Text -->
+                <div class="copy">
+
+                    <p class="eyebrow">
+                        AN INTERACTIVE MEMORY
+                    </p>
+
+                    <h1>
+                        "I wish some<br>
+                        <em>moments lasted</em><br>
+                        a little longer."
+                    </h1>
+
+                    <p class="body">
+                        We don't always realize when a moment<br>
+                        becomes a memory, until time reminds us.
+                    </p>
+
+                    <button class="text-button" id="enterButton">
+                        ENTER THE EPHEMERAL ↗
+                    </button>
+
+                </div>
+
+                <!-- Decorative Stars -->
+                <span class="star star1">✳</span>
+                <span class="star star2">✦</span>
+
+            </section>
+
+
+            <!-- Scene 2: DISTANCE -->
+
+            <section class="scene" id="distance">
+
+                <!-- Background Element -->
+                <div class="orbit"></div>
+
+                <!-- Main Text -->
+                <div class="copy distance-copy">
+
+                    <p class="eyebrow">
+                        02 — SEPARATION
+                    </p>
+
+                    <h2>
+                        The art of<br>
+                        <em>impermanence.</em>
+                    </h2>
+
+                    <p class="body">
+                        Funny how things slowly fade,<br>
+                        as the little details become harder to recall.<br> 
+                        
+                        <br><small>Move your cursor. Follow what disappears.</small><br>
+                        <small>On mobile, tap the drifting flower.</small>
+                    </p>
+
+                </div>
+
+                <!-- Interactive Flower -->
+                <div class="butterfly" id="butterfly">
+                    ✿
+                </div>
+
+                <!-- Fading Text -->
+                <div class="vanishing-word" id="vanishingWord">
+                    STAY
+                </div>
+
+                <!-- Navigation -->
+                <button class="next" data-next="memories">
+                    CONTINUE →
+                </button>
+
+            </section>
+
+
+            <!-- Scene 3: Memories -->
+
+            <section class="scene" id="memories">
+
+                <!-- Main Text -->
+                <div class="copy memory-heading">
+
+                    <p class="eyebrow">
+                        03 — MEMORIES
+                    </p>
+
+                    <h2>
+                        It's always<br>
+                        <em>the little things.</em>
+                    </h2>
+
+                    <p class="body">
+                        A song, a familiar place, a random detail. Somehow, they bring it all back.<br>
+                        <small>Click a fragment. Each one holds something different.</small>
+                    </p>
+
+                </div>
+
+                <!-- Interactive Memory Fragments -->
+                <div class="memory-field">
+
+                    <button class="memory m1"
+                        data-message="I heard this again and immediately reminded me of ...">
+                        01
+                        <span>sound</span>
+                    </button>
+
+                    <button class="memory m2"
+                        data-message="I wonder if it still looks the same ...">
+                        02
+                        <span>place</span>
+                    </button>
+
+                    <button class="memory m3"
+                        data-message="Why does this feel special ...">
+                        03
+                        <span>detail</span>
+                    </button>
+
+                    <button class="memory m4"
+                        data-message="I miss how things felt back then ...">
+                        04
+                        <span>feeling</span>
+                    </button>
+
+                </div>
+
+                <!-- Revealed Memory Message -->
+                <div class="memory-message" id="memoryMessage">
+                    Choose a fragment<br>
+                    to uncover its memory.
+                </div>
+
+                <!-- Navigation -->
+                <button class="next" data-next="lettinggo">
+                    CONTINUE →
+                </button>
+
+            </section>
+
+
+            <!-- Scene 4: Letting Go -->
+
+            <section class="scene" id="lettinggo">
+
+                <!-- Main Text -->
+                <div class="copy letting-copy">
+
+                    <p class="eyebrow">
+                        04 — LETTING GO
+                    </p>
+
+                    <h2>
+                        Letting<em> go.</em>
+                    </h2>
+
+                    <p class="body">
+                        Sometimes, letting go is the best way of holding on and the only way to grow. <br>
+                        <small>Drag the fragments away. See what happens when you make space.</small>
+                    </p>
+
+                </div>
+
+                <!-- Drift Elements -->
+                <div class="drift-field">
+
+                    <div class="drift-item">
+                        a moment
+                    </div>
+
+                    <div class="drift-item">
+                        a person
+                    </div>
+
+                    <div class="drift-item">
+                        a place
+                    </div>
+
+                    <div class="drift-item">
+                        a feeling
+                    </div>
+
+                </div>
+
+                <!-- Interaction Counter -->
+                <div class="letting-note" id="lettingNote">
+                    0 / 4 released
+                </div>
+
+                <!-- Nav -->
+                <button class="next" data-next="EPHEMERAL">
+                    CONTINUE →
+                </button>
+
+            </section>
+
+
+            <!-- Scene 5: Ephemeral -->
+
+            <section class="scene" id="EPHEMERAL">
+
+                <!-- Background Elements -->
+                <div class="final-sun"></div>
+
+                <!-- Animated Particles -->
+                <div id="particles"></div>
+
+                <!-- Final Message -->
+                <div class="copy final-copy">
+
+                    <p class="eyebrow">
+                        05 — EPHEMERAL
+                    </p>
+
+                    <h2>
+                        Even after everything,<br>
+                        <em>somethings will always remain.</em>
+                    </h2>
+
+                    <p class="body">
+                        Maybe moving on doesn't mean forgetting.<br>
+                        Maybe it means learning to embrace the present.
+                    </p>
+
+                    <!-- Replay -->
+                    <button class="text-button" id="replayButton">
+                        RETURN TO THE BEGINNING ↺
+                    </button>
+
+                </div>
+
+                <!-- Footer -->
+                <div class="signature">
+                    EMBRACE CHANGE
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <script src="script.js"></script>
+
+
+    </body>
+
+
+</html>
