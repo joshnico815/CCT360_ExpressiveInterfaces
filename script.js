@@ -14,6 +14,37 @@ function showScene(next) {
 
 document.getElementById('enterButton').addEventListener('click', () => showScene(1));
 
+// Background music toggle
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+let musicPlaying = false;
+
+// Start music when entering Stage 2
+document.getElementById("enterButton").addEventListener("click", () => {
+  backgroundMusic.play()
+    .then(() => {
+      musicPlaying = true;
+      musicToggle.textContent = "MUSIC: ON";
+    })
+    .catch(() => {
+      musicToggle.textContent = "MUSIC: OFF";
+    });
+});
+
+// Allow users to turn music on and off
+musicToggle.addEventListener("click", () => {
+  if (musicPlaying) {
+    backgroundMusic.pause();
+    musicPlaying = false;
+    musicToggle.textContent = "MUSIC: OFF";
+  } else {
+    backgroundMusic.play();
+    musicPlaying = true;
+    musicToggle.textContent = "MUSIC: ON";
+  }
+});
+
 
 // Stage 2: The drifting flower follows the pointer; STAY fades as it moves away
 const butterfly = document.getElementById('butterfly');
@@ -77,6 +108,7 @@ document.querySelectorAll('[data-next]').forEach(button => button.addEventListen
   showScene(Array.from(scenes).findIndex(scene => scene.id === button.dataset.next));
 }));
 
+
 // Stage 5: Floating light particles
 const particleField = document.getElementById('particles');
 
@@ -95,38 +127,3 @@ document.getElementById('replayButton').addEventListener('click', () => {
   memoryMessage.innerHTML = 'Choose a fragment<br>to uncover its memory.';
   showScene(0);
 });
-
-// Background music controls
-const backgroundMusic = document.getElementById("backgroundMusic");
-const musicToggle = document.getElementById("musicToggle");
-
-let musicPlaying = false;
-
-// Start music when entering the webpage
-document.getElementById("enterButton").addEventListener("click", () => {
-  backgroundMusic.play()
-    .then(() => {
-      musicPlaying = true;
-      musicToggle.textContent = "MUSIC: ON";
-    })
-    .catch(() => {
-      musicToggle.textContent = "MUSIC: OFF";
-    });
-});
-
-// Allow users to turn music on and off
-musicToggle.addEventListener("click", () => {
-  if (musicPlaying) {
-    backgroundMusic.pause();
-    musicPlaying = false;
-    musicToggle.textContent = "MUSIC: OFF";
-  } else {
-    backgroundMusic.play();
-    musicPlaying = true;
-    musicToggle.textContent = "MUSIC: ON";
-  }
-});
-
-
-
-
