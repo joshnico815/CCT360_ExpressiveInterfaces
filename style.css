@@ -1,6 +1,4 @@
-
 /* global preset */
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -27,9 +25,7 @@ button {
     font: inherit;
 }
 
-
 /* main content */
-
 #experience {
     position: relative;
     width: 100%;
@@ -43,9 +39,7 @@ button {
         linear-gradient(145deg, #2e191f 5%, #502d46 55%, #76363f 100%);
 }
 
-
 /* texture & header */
-
 .grain {
     position: fixed;
     inset: -50%;
@@ -73,9 +67,7 @@ header {
     letter-spacing: 0.24em;
 }
 
-
 /* layout & transitions */
-
 .scene {
     position: absolute;
     inset: 0;
@@ -95,9 +87,7 @@ header {
     pointer-events: none;
 }
 
-
 /* typography & buttons */
-
 .copy {
     position: absolute;
     z-index: 3;
@@ -113,8 +103,7 @@ header {
     letter-spacing: 0.3em;
 }
 
-h1,
-h2 {
+h1, h2 {
     font-family: Georgia, serif;
     font-weight: 400;
     letter-spacing: -0.055em;
@@ -129,8 +118,7 @@ h2 {
     font-size: clamp(48px, 6.4vw, 88px);
 }
 
-h1 em,
-h2 em {
+h1 em, h2 em {
     color: var(--pink);
     font-weight: 400;
 }
@@ -147,23 +135,19 @@ h2 em {
     color: #f0a2b4;
 }
 
-.text-button,
-.next {
+.text-button, .next {
     margin-top: 32px;
     padding: 12px 0;
-
     border: 0;
     border-bottom: 1px solid #f7dce38c;
     background: transparent;
-
     cursor: pointer;
     font-size: 10px;
     letter-spacing: 0.2em;
     transition: 0.3s;
 }
 
-.text-button:hover,
-.next:hover {
+.text-button:hover, .next:hover {
     color: var(--peach);
     letter-spacing: 0.27em;
 }
@@ -176,29 +160,22 @@ h2 em {
     color: var(--muted);
 }
 
-
 /* Stage 1 */
-
-.sun,
-.final-sun {
+.sun, .final-sun {
     position: absolute;
     width: min(42vw, 540px);
     aspect-ratio: 1;
     right: 8%;
     top: 12%;
-
     border-radius: 50%;
-
     background: linear-gradient(
         145deg,
         #f8b18e,
         #f36687 55%,
         #a64d67
     );
-
     opacity: 0.82;
     box-shadow: 0 0 100px #f3668738;
-
     animation: pulse 8s ease-in-out infinite alternate;
 }
 
@@ -208,9 +185,7 @@ h2 em {
     left: 35%;
     width: 90%;
     height: 48%;
-
     border-radius: 50% 50% 0 0;
-
     background: linear-gradient(#502d4620, #2e191f 75%);
     filter: blur(5px);
 }
@@ -232,9 +207,7 @@ h2 em {
     bottom: 17%;
 }
 
-
 /* Stage 2 */
-
 .distance-copy {
     left: 15%;
 }
@@ -247,10 +220,8 @@ h2 em {
     min-height: 520px;
     right: -10%;
     top: -12%;
-
     border: 1px solid #f7dce326;
     border-radius: 50%;
-
     box-shadow:
         0 0 0 55px #f7dce308,
         0 0 0 110px #f7dce305;
@@ -261,14 +232,11 @@ h2 em {
     z-index: 4;
     left: 70%;
     top: 38%;
-
     color: #ffb1c2;
     font-size: 54px;
     text-shadow: 0 0 28px #f36687b3;
-
     cursor: pointer;
     user-select: none;
-
     animation: float 3s ease-in-out infinite;
 }
 
@@ -276,17 +244,13 @@ h2 em {
     position: absolute;
     right: 13%;
     bottom: 16%;
-
     color: #f7dce32e;
     font: clamp(70px, 15vw, 190px) Georgia, serif;
     letter-spacing: 0.12em;
-
     transition: 0.7s;
 }
 
-
 /* Stage 3 */
-
 .memory-heading {
     top: 15%;
     left: 10%;
@@ -312,24 +276,18 @@ h2 em {
     width: 125px;
     height: 155px;
     padding: 15px;
-
     border: 1px solid #ffdae273;
-
     background: linear-gradient(
         145deg,
         #f366873d,
         #2e191f80
     );
-
     box-shadow: 0 18px 55px #14081138;
     backdrop-filter: blur(5px);
-
     color: #ffe1e7;
     cursor: pointer;
-
     font: 30px Georgia, serif;
     text-align: left;
-
     pointer-events: auto;
     transition: 0.4s;
 }
@@ -337,15 +295,13 @@ h2 em {
 .memory span {
     display: block;
     margin-top: 72px;
-
     color: #f3a6b8;
     font: 9px "Trebuchet MS", sans-serif;
     letter-spacing: 0.2em;
     text-transform: uppercase;
 }
 
-.memory:hover,
-.memory.selected {
+.memory:hover, .memory.selected {
     transform: translateY(-12px) scale(1.06);
     background: #f366876b;
 }
@@ -379,9 +335,7 @@ h2 em {
     left: 50%;
     bottom: 8%;
     transform: translateX(-50%);
-
     width: min(420px, 80%);
-
     color: #f6c5d0;
     font: 17px/1.5 Georgia, serif;
     text-align: center;
@@ -389,9 +343,7 @@ h2 em {
     pointer-events: none;
 }
 
-
 /* Stage 4 */
-
 .letting-copy {
     top: 18%;
     left: 12%;
@@ -410,18 +362,14 @@ h2 em {
 .drift-item {
     position: absolute;
     padding: 16px 23px;
-
     border: 1px solid #f7dce380;
     border-radius: 50%;
-
     background: #f3668721;
     color: #f8cbd5;
-
     cursor: grab;
     font: 15px Georgia, serif;
     user-select: none;
     touch-action: none;
-
     transition: opacity 0.5s, transform 0.3s;
 }
 
@@ -449,15 +397,12 @@ h2 em {
     position: absolute;
     left: 12%;
     bottom: 7%;
-
     color: #f7dce38c;
     font-size: 10px;
     letter-spacing: 0.18em;
 }
 
-
 /* Stage 5 */
-
 .final-sun {
     width: min(55vw, 680px);
     right: 15%;
@@ -469,7 +414,6 @@ h2 em {
     left: 50%;
     top: 48%;
     width: 85%;
-
     text-align: center;
     transform: translate(-50%, -50%);
 }
@@ -482,32 +426,24 @@ h2 em {
     position: absolute;
     bottom: 5%;
     width: 100%;
-
     color: #f7dce361;
     font-size: 9px;
     letter-spacing: 0.35em;
     text-align: center;
 }
 
-
 /* Particles */
-
 .particle {
     position: absolute;
     width: 5px;
     height: 5px;
-
     border-radius: 50%;
-
     background: #ffd0d7;
     box-shadow: 0 0 18px #f36687;
-
     animation: rise 7s linear infinite;
 }
 
-
 /* Animations */
-
 @keyframes sceneIn {
     from {
         opacity: 0;
@@ -577,9 +513,7 @@ h2 em {
     }
 }
 
-
 /* Responsiveness */
-
 @media (max-width: 700px) {
 
     #experience {
@@ -601,9 +535,7 @@ h2 em {
         font-size: clamp(58px, 15vw, 90px);
     }
 
-
     /* Stage 1 */
-
     .sun {
         width: 75vw;
         right: -20%;
@@ -616,9 +548,7 @@ h2 em {
         width: 130%;
     }
 
-
     /* Stage 2 */
-
     .distance-copy {
         top: 40%;
     }
@@ -640,9 +570,7 @@ h2 em {
         font-size: 20vw;
     }
 
-
     /* Stage 3 */
-
     .memory-heading {
         left: 8%;
         top: 13%;
@@ -694,9 +622,7 @@ h2 em {
         font-size: 14px;
     }
 
-
     /* Stage 4 */
-
     .letting-copy {
         left: 8%;
         top: 17%;
@@ -740,31 +666,51 @@ h2 em {
         bottom: 5%;
     }
 
-
     /* Stage 5 */
-
     .final-copy {
-        width: 90%;
-        top: 46%;
+        width: 88%;
+        left: 50%;
+        top: 43%;
+        transform: translate(-50%, -50%);
+    }
+
+    .final-copy .eyebrow {
+        margin-bottom: 18px;
+        font-size: 9px;
     }
 
     .final-copy h2 {
-        font-size: 11vw;
+        font-size: clamp(32px, 9vw, 42px);
+        line-height: 1.12;
+        letter-spacing: -0.045em;
     }
 
     .final-copy .body {
-        font-size: 11px;
+        margin-top: 20px;
+        font-size: 12px;
+        line-height: 1.7;
     }
 
-    .next {
-        right: 7vw;
-        bottom: 4vh;
+    .final-copy .text-button {
+        margin-top: 25px;
+        font-size: 9px;
+        letter-spacing: 0.12em;
+    }
+
+    .final-sun {
+        width: 85vw;
+        right: -5%;
+        top: 8%;
+    }
+
+    .signature {
+        bottom: 4%;
+        font-size: 8px;
+        letter-spacing: 0.25em;
     }
 }
 
-
 /* Reduced Motion */
-
 @media (prefers-reduced-motion: reduce) {
 
     *,
@@ -794,7 +740,5 @@ h2 em {
 .music-toggle:hover {
   color: #f36687;
 }
-
-
 
 
